@@ -1,5 +1,5 @@
-import Navbar from "./Navbar";
-import Counter from "./Counter";
+import Navbar from "./Component/Navbar";
+import Counter from "./Component/Counter";
 import "./App.css";
 
 function App() {
